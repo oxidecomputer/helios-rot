@@ -15,7 +15,7 @@ der = { version = "0.7.10", default-features = false }
 getrandom = "0.4.3"
 os-rot = { path = "os-rot" }
 p384 = { version = "0.13.1", default-features = false }
-pki-playground = { git = "https://github.com/oxidecomputer/pki-playground", rev = "98865b0f4716c52adcb6d940fdb8c3ab90ad409a" }
+pki-playground = { git = "https://github.com/oxidecomputer/pki-playground", rev = "e6db248918b8ae0aea1254114632e718f9204ff2" }
 rustix = "1.1.4"
 serde = { version = "1.0.228", default-features = false }
 serde_with = { version = "3.21.0", default-features = false }
