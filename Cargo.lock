@@ -122,7 +122,7 @@ checksum = "2a4385e2e34eb35d6b3efe798b9eb88096925d87726c0798709bf56d9ed84af3"
 [[package]]
 name = "api_identity"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "omicron-workspace-hack",
  "proc-macro2",
@@ -374,7 +374,7 @@ dependencies = [
 [[package]]
 name = "bootstore"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "bytes",
  "camino",
@@ -1029,6 +1029,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "dpd-types"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/dendrite?rev=84867e9596d0d95f044c46da80ef3217cfca3b2c#84867e9596d0d95f044c46da80ef3217cfca3b2c"
+dependencies = [
+ "dpd-types-versions",
+]
+
+[[package]]
+name = "dpd-types-versions"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/dendrite?rev=84867e9596d0d95f044c46da80ef3217cfca3b2c#84867e9596d0d95f044c46da80ef3217cfca3b2c"
+dependencies = [
+ "chrono",
+ "oxnet",
+ "rand 0.9.5",
+ "schemars 0.8.22",
+ "serde",
+ "thiserror 2.0.18",
+ "uuid",
+]
+
+[[package]]
 name = "dropshot"
 version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1436,7 +1458,7 @@ dependencies = [
 [[package]]
 name = "gfss"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "digest 0.10.7",
  "omicron-workspace-hack",
@@ -2392,7 +2414,7 @@ dependencies = [
 [[package]]
 name = "omicron-common"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "anyhow",
  "api_identity",
@@ -2439,7 +2461,7 @@ dependencies = [
 [[package]]
 name = "omicron-generation-kinds"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "oxide-generation",
  "oxide-generation-macros",
@@ -2448,7 +2470,7 @@ dependencies = [
 [[package]]
 name = "omicron-ledger"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "async-trait",
  "atomicwrites",
@@ -2465,7 +2487,7 @@ dependencies = [
 [[package]]
 name = "omicron-passwords"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "argon2",
  "omicron-workspace-hack",
@@ -2480,7 +2502,7 @@ dependencies = [
 [[package]]
 name = "omicron-uuid-kinds"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "daft",
  "newtype-uuid",
@@ -3925,7 +3947,7 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 [[package]]
 name = "sled-agent-client"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3956,7 +3978,7 @@ dependencies = [
 [[package]]
 name = "sled-agent-types"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3987,7 +4009,7 @@ dependencies = [
 [[package]]
 name = "sled-agent-types-versions"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3996,6 +4018,7 @@ dependencies = [
  "camino",
  "chrono",
  "daft",
+ "dpd-types",
  "iddqd",
  "indent_write",
  "ipnetwork",
@@ -4027,7 +4050,7 @@ dependencies = [
 [[package]]
 name = "sled-hardware-types"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "daft",
  "omicron-workspace-hack",
@@ -4717,7 +4740,7 @@ dependencies = [
 [[package]]
 name = "trust-quorum-types-versions"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=14c7e9310cb527a42087579a6d1dc0e702cca37e#14c7e9310cb527a42087579a6d1dc0e702cca37e"
+source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "byte-wrapper",
  "daft",

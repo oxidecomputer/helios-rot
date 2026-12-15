@@ -21,9 +21,8 @@ rustix = "1.1.4"
 serde = { version = "1.0.228", default-features = false }
 serde_with = { version = "3.21.0", default-features = false }
 
-# DO NOT MERGE: these must point to the main omicron branch
-sled-agent-client = { git = "https://github.com/oxidecomputer/omicron", rev = "14c7e9310cb527a42087579a6d1dc0e702cca37e" }
-sled-agent-types-versions = { git = "https://github.com/oxidecomputer/omicron", rev = "14c7e9310cb527a42087579a6d1dc0e702cca37e" }
+sled-agent-client = { git = "https://github.com/oxidecomputer/omicron", rev = "08a7d2410a30fe11cddc68d899304e12c0980d53" }
+sled-agent-types-versions = { git = "https://github.com/oxidecomputer/omicron", rev = "08a7d2410a30fe11cddc68d899304e12c0980d53" }
 
 slog = { version = "2.8.2", default-features = false }
 thiserror = { version = "2.0.18", default-features = false }
